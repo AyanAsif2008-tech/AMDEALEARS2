@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    font-family: "Poppins", sans-serif;
+    padding: 0;
+    margin: 0;
+}
+
+.cards {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr) !important;
+    place-items: center;
+}
+
+.cards .card {
+    /* border: 1px solid lightgrey; */
+    border-radius: 40px;
+    width: 300px;
+    font-weight: bold;
+    font-size: 20px;
+    box-shadow: 0px 0px 5px 1px rgb(216, 214, 214);
+    background-color: rgb(255, 255, 255);
+    line-height: 40px;
+    transition: transform 0.7s ease-in-out;
+    margin-bottom: 20px;
+    color: rgb(44, 44, 44);
+}
+
+.cards .card:hover {
+    transform: translateY(-8px)scale(1.03);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.cards .card .card-banner img {
+    width: 100%;
+    height: 250px;
+}
+
+.navbar {
+    padding: 0;
+    margin-bottom: 0;
+    /* background-color: orange; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(to right, orange, yellow, orange, yellow, orange);
+    position: sticky;
+    z-index: 1000px;
+}
+
+.navbar .logo img {
+    width: 200px;
+}
+
+.navbar .items ul {
+    list-style-type: none;
+    display: flex;
+    gap: 50px;
+    color: rgb(254, 255, 255);
+}
+
+
+.btn {
+    border: none;
+    border-radius: 50px;
+    width: 90px;
+    padding: 7px;
+    background-color: black;
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    /* background: linear-gradient(90deg, #002fff, #09d7ee);
+            background-clip: text;
+            -webkit-text-fill-color: transparent; */
+    line-height: 100px;
+    margin-bottom: 100px;
+    font-size: 40px;
+    color: rgb(0, 153, 255);
+}
+
+.coverpage {
+    /* background: url(./images/coverpage.jpg) no-repeat center center/cover; */
+    height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.content {
+    display: flex;
+    justify-content: space-around;
+    background-color: black;
+    color: aliceblue;
+    line-height: 40px;
+}
+
+.items ul a {
+    /* background: linear-gradient(90deg, #000000, #282024);
+            background-clip: text;
+            -webkit-text-fill-color: transparent; */
+    color: black;
+    text-decoration: none;
+}
+
+.btn a {
+    color: white;
+    text-decoration: none;
+}
+
+@media(min-width:200px) and (max-width:500px) {
+    .cards {
+        display: grid !important;
+        grid-template-columns: repeat(1, 1fr) !important;
+        place-items: center;
+        margin-left: 5px;
+    }
+    .cards .card .card-banner img {
+    width: 100%;
+    height: 100px;
+}
+.cards .card {
+    /* border: 1px solid lightgrey; */
+    border-radius: 10px;
+    width: 180px;
+    font-weight: bold;
+    font-size: 11px;
+    box-shadow: 0px 0px 5px 1px rgb(216, 214, 214);
+    background-color: rgb(255, 255, 255);
+    line-height: 25px;
+    transition: transform 0.7s ease-in-out;
+    margin-bottom: 20px;
+    color: rgb(44, 44, 44);
+}
+    .navbar {
+        padding: 0;
+        margin-bottom: 0;
+        width: 380px;
+        /* background-color: orange; */
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: linear-gradient(to right, orange, yellow, orange, yellow, orange);
+    }
+
+    .coverpage {
+        /* background: url(./images/coverpage.jpg) no-repeat center center/cover; */
+        height: 200px;
+        width: 380px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        color: white;
+    }
+
+    .navbar .items ul {
+        list-style-type: none;
+        display: flex;
+        gap: 17px;
+        font-size: 7px;
+        color: rgb(254, 255, 255);
+    }
+
+    .btn {
+        border: none;
+        border-radius: 50px;
+        width: 30px;
+        padding: 4px;
+        background-color: black;
+        color: white;
+        font-size: 5px;
+    }
+
+    .navbar .logo img {
+        width: 90px;
+    }
+
+    .content {
+        display: flex;
+        justify-content: space-around;
+        background-color: black;
+        color: aliceblue;
+        line-height: 30px;
+        font-size: 10px;
+        width: 380px;
+    }
+h1 {
+    text-align: center;
+    /* background: linear-gradient(90deg, #002fff, #09d7ee);
+            background-clip: text;
+            -webkit-text-fill-color: transparent; */
+    line-height: 100px;
+    margin-bottom: 30px;
+    font-size: 18px;
+    color: rgb(0, 153, 255);
+}
+
+}

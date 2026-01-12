@@ -1,0 +1,241 @@
+[
+    {
+        "p_id": 1,
+        "p_name": "Rolex",
+        "p_price": "99,999",
+        "p_img":"./images/p1.jpg"
+        
+
+    },
+    {
+        "p_id": 2,
+        "p_name": "Prestige",
+        "p_price": "9,999",
+        "p_img":"./images/p2.jpg"
+       
+
+    },
+    {
+        "p_id": 3,
+        "p_name": "Rolex",
+        "p_price": "199,999",
+        "p_img":"./images/p3.jpg"
+        
+    },
+    {
+        "p_id": 4,
+        "p_name": "Rolex",
+        "p_price": "299,999",
+        "p_img":"./images/p4.jpg"
+        
+
+    },
+    {
+        "p_id": 5,
+        "p_name": "Rolex",
+        "p_price": "249,999",
+        "p_img":"./images/p5.jpg"
+        
+
+    },
+    {
+        "p_id": 6,
+        "p_name": "Rolex",
+        "p_price": "399,999",
+        "p_img":"./images/p6.jpg"
+       
+
+    },
+    {
+        "p_id": 7,
+        "p_name": "Formal Watch",
+        "p_price": "12,999",
+        "p_img":"./images/p7.jpg"
+       
+
+    },
+    {
+        "p_id": 8,
+        "p_name": "Quartz",
+        "p_price": "14,999",
+        "p_img":"./images/p8.jpg"
+       
+
+    },
+    {
+        "p_id": 9,
+        "p_name": "Master",
+        "p_price": "25,999",
+        "p_img":"./images/p9.jpg"
+       
+
+    },
+    {
+        "p_id": 10,
+        "p_name": "Movado",
+        "p_price": "56,999",
+        "p_img":"./images/p10.jpg"
+       
+
+    },
+    {
+        "p_id": 11,
+        "p_name": "Prestige",
+        "p_price": "20,999",
+        "p_img":"./images/p11.jpg"
+       
+
+    },
+    {
+        "p_id": 12,
+        "p_name": "Pollen",
+        "p_price": "45,999",
+        "p_img":"./images/p12.jpg"
+       
+
+    },
+    {
+        "p_id": 13,
+        "p_name": "Rolex",
+        "p_price": "17,999",
+        "p_img":"./images/pw1.jpg"
+       
+
+    },
+    {
+        "p_id": 14,
+        "p_name": "Cartier",
+        "p_price": "12,999",
+        "p_img":"./images/pw2.jpg"
+       
+
+    },
+    {
+        "p_id": 15,
+        "p_name": "Omega",
+        "p_price": "10,999",
+        "p_img":"./images/pw3.jpg"
+       
+
+    },
+    {
+        "p_id": 16,
+        "p_name": "Fossil",
+        "p_price": "18,999",
+        "p_img":"./images/pw4.jpg"
+       
+
+    },
+    {
+        "p_id": 17,
+        "p_name": "Michael Kors",
+        "p_price": "16,999",
+        "p_img":"./images/pw5.jpg"
+       
+
+    },
+    {
+        "p_id": 18,
+        "p_name": "Seiko",
+        "p_price": "20,999",
+        "p_img":"./images/pw6.jpg"
+       
+
+    },
+    {
+        "p_id": 19,
+        "p_name": "Citizen",
+        "p_price": "9,999",
+        "p_img":"./images/pw7.jpg"
+       
+
+    },
+    {
+        "p_id": 20,
+        "p_name": "Tissot",
+        "p_price": "14,999",
+        "p_img":"./images/pw8.jpg"
+       
+
+    },
+    {
+        "p_id": 21,
+        "p_name": "T900 Ultra",
+        "p_price": "5,999",
+        "p_img":"./images/sw2.jpg"
+       
+
+    },
+    {
+        "p_id": 22,
+        "p_name": "Ugs T700",
+        "p_price": "25,999",
+        "p_img":"./images/sw3.jpg"
+       
+
+    },
+    {
+        "p_id": 23,
+        "p_name": "Appox T600",
+        "p_price": "7,999",
+        "p_img":"./images/sw4.jpg"
+       
+
+    },
+    {
+        "p_id": 24,
+        "p_name": "T800 Ultra",
+        "p_price": "4,999",
+        "p_img":"./images/sw5.jpg"
+       
+
+    },
+    {
+        "p_id": 25,
+        "p_name": "T1100 ultra Brand new",
+        "p_price": "9,999",
+        "p_img":"./images/sw6.jpg"
+       
+
+    },
+    {
+        "p_id": 26,
+        "p_name": "St 400",
+        "p_price": "17,999",
+        "p_img":"./images/sw7.jpg"
+       
+
+    },
+    {
+        "p_id": 27,
+        "p_name": "JY 9t0",
+        "p_price": "40,499",
+        "p_img":"./images/sw8.jpg"
+       
+
+    },
+    {       
+        "p_id": 28,
+        "p_name": "Aw 800C",
+        "p_price": "54,999",
+        "p_img":"./images/sw9.jpg"
+       
+
+    },
+    {
+        "p_id": 29,
+        "p_name": "A6 200",
+        "p_price": "32,999",
+        "p_img":"./images/sw10.jpg"
+       
+
+    },
+    {
+        "p_id": 30,
+        "p_name": "Zt 500",
+        "p_price": "41,999",
+        "p_img":"./images/sw11.jpg"
+       
+
+    }
+]
